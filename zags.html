@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAGS | Qimmat Video Studio</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0d0d0d;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #ffffff;
+            padding: 20px 0;
+            box-sizing: border-box;
+        }
+
+        .navigation-header {
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            justify-content: flex-start;
+            margin-bottom: 15px;
+            padding: 0 5%;
+            box-sizing: border-box;
+        }
+
+        .back-to-index-btn {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 10px 20px;
+            border: 2px solid #ffd700;
+            border-radius: 25px;
+            background: transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+        }
+
+        .back-to-index-btn:hover {
+            background: #ffd700;
+            color: #000000;
+            box-shadow: 0 0 20px #ffd700, 0 0 30px #ffae00;
+            transform: scale(1.05);
+        }
+
+        .zags-container {
+            text-align: center;
+            background: #161616;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+            max-width: 500px;
+            width: 90%;
+            border: 1px solid #252525;
+            box-sizing: border-box;
+        }
+
+        .logo-title {
+            font-size: 1rem;
+            color: #777777;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+
+        .shiny-text {
+            font-family: 'Cinzel', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 0 0 15px 0;
+            text-shadow: 0 0 10px #ffd700, 0 0 20px #ffae00;
+            animation: glowShine 2.5s infinite alternate;
+        }
+
+        @keyframes glowShine {
+            0% { text-shadow: 0 0 10px #ffd700, 0 0 20px #ffae00, 0 0 30px #ff8800; }
+            100% { text-shadow: 0 0 20px #ffffff, 0 0 35px #ffd700, 0 0 55px #ffae00, 0 0 75px #ff5500; }
+        }
+
+        .short-info {
+            color: #cccccc;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .info-btn {
+            background: linear-gradient(45deg, #ffd700, #ffae00);
+            color: #000000;
+            border: none;
+            padding: 14px 35px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .info-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.6);
+        }
+
+        .info-content {
+            display: none;
+            text-align: left;
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid #333;
+            animation: slideDown 0.5s ease forwards;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .info-content h2 {
+            font-size: 1.3rem;
+            color: #ffd700;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 5px;
+        }
+
+        .info-content p, .info-content li {
+            color: #dddddd;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .info-content ul { padding-left: 20px; margin: 0; }
+        .info-content li { margin-bottom: 8px; }
+
+        .contact-box {
+            background: #1f1f1f;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #ffd700;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navigation-header">
+        <a href="index.html" class="back-to-index-btn">⬅ Bosh sahifa</a>
+    </div>
+
+    <div class="zags-container">
+        <div class="logo-title">Qimmat Video Studio</div>
+        <h1 class="shiny-text">ZAGS</h1>
+        <p class="short-info">Nikoh marosimlarini zamonaviy 4K Ultra HD formatida, kino uslubida professional tasvirga olish xizmati.</p>
+        <button class="info-btn" onclick="toggleInfo('zagsInfo')">📖 Barcha ma'lumot</button>
+
+        <div id="zagsInfo" class="info-content">
+            <h2>❤️ ZAGS marosimi haqida</h2>
+            <p>Qimmat Video Studio nikoh marosimlarini zamonaviy 4K Ultra HD kameralar yordamida professional darajada tasvirga oladi. Bizning maqsadimiz har bir juftlikning eng baxtli kunini kino uslubida videoga olib, umr bo'yi saqlanadigan xotira yaratishdir.</p>
+            
+            <h2>🎬 Ish jarayoni</h2>
+            <ul>
+                <li>📞 Buyurtmani qabul qilish</li>
+                <li>📅 Sana va vaqtni band qilish</li>
+                <li>🤝 Mijoz bilan uchrashuv</li>
+                <li>📝 Video olish rejasini tuzish</li>
+                <li>📍 Lokatsiyani oldindan ko'rish</li>
+                <li>📷 4K Ultra HD suratga olish</li>
+                <li>🎤 Professional ovoz yozish</li>
+                <li>🚁 Drone orqali tashqi lavhalarni olish</li>
+                <li>💻 Adobe Premiere Pro orqali montaj</li>
+                <li>🎨 Professional Color Grading</li>
+                <li>✨ Slow Motion va Cinematic effektlar</li>
+                <li>🎵 Premium fon musiqasi qo'shish</li>
+                <li>📀 Tayyor videoni USB yoki Telegram orqali topshirish</li>
+            </ul>
+
+            <h2>📷 Ishlatiladigan uskunalar</h2>
+            <ul>
+                <li>📹 Sony Alpha 4K Camera</li>
+                <li>📹 Canon EOS R</li>
+                <li>🚁 DJI Mini Drone</li>
+                <li>🎥 DJI Ronin Gimbal</li>
+                <li>🎤 Rode Wireless Mikrofon</li>
+                <li>💡 Professional LED Light</li>
+                <li>📸 Professional Tripod</li>
+                <li>💾 SSD Professional Storage</li>
+            </ul>
+
+            <h2>💎 Videoda nimalar bo'ladi?</h2>
+            <ul>
+                <li>💍 Uzuk almashish marosimi</li>
+                <li>❤️ Nikohni ro'yxatdan o'tkazish</li>
+                <li>👨‍👩‍👧 Ota-onalar bilan lavhalar</li>
+                <li>📸 Fotosessiya</li>
+                <li>🌹 Gullar va bezaklar</li>
+                <li>🎥 Drone lavhalari</li>
+                <li>🎬 Slow Motion sahnalari</li>
+                <li>✨ Cinematic o'tish effektlari</li>
+                <li>🎵 Maxsus fon musiqasi</li>
+                <li>🎞️ Professional intro va outro</li>
+            </ul>
+
+            <h2>⭐ Bizning afzalliklarimiz</h2>
+            <ul>
+                <li>✔ 10+ yillik tajriba</li>
+                <li>✔ 700+ muvaffaqiyatli ZAGS videolari</li>
+                <li>✔ 4K Ultra HD sifat</li>
+                <li>✔ Drone orqali suratga olish</li>
+                <li>✔ Premium Montaj</li>
+                <li>✔ Motion Graphics</li>
+                <li>✔ Color Grading</li>
+                <li>✔ Tezkor tayyorlash</li>
+                <li>✔ Sifat kafolati</li>
+            </ul>
+
+            <h2>📋 Kerakli ma'lumotlar</h2>
+            <ul>
+                <li>📅 Marosim sanasi</li>
+                <li>📍 Marosim manzili</li>
+                <li>⏰ Boshlanish vaqti</li>
+                <li>👰🤵 Kelin va kuyov ismlari</li>
+                <li>📞 Aloqa telefon raqami</li>
+                <li>📹 Qo'shimcha xizmatlar (drone, reels va boshqalar)</li>
+            </ul>
+
+            <h2>📞 Bog'lanish</h2>
+            <div class="contact-box">
+                <p><strong>Telefon 1:</strong> +998 97 391 08 43</p>
+                <p><strong>Telefon 2:</strong> +998 99 141 22 77</p>
+                <p><strong>Telegram:</strong> @QimmatVideoStudio</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleInfo(id) {
+            var infoDiv = document.getElementById(id);
+            if (infoDiv.style.display === "block") {
+                infoDiv.style.display = "none";
+            } else {
+                infoDiv.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
